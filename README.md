@@ -1,6 +1,6 @@
 # Hi, I'm Amol 👋
 
-🎓 CSE Student  
+🎓 B.Tech CSE Student at DPGU  
 🐍 Python Developer  
 🤖 Building AI Assistants  
 🔧 Arduino Enthusiast  
@@ -22,6 +22,12 @@
 - OOP
 - File Handling
 - Exception Handling
+
+## 🎯 Goals for 2026
+- Strengthen DSA skills
+- Build Arduino-based IoT projects
+- Contribute to Open Source
+- Develop AI-powered applications
 
 ## 📫 Connect With Me
 GitHub: https://github.com/amol-ukawat
