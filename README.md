@@ -1,33 +1,38 @@
-# Hi, I'm Amol 👋
+# Hey, I'm Amol Ukawat 👋
 
-🎓 B.Tech CSE Student at DPGU  
-🐍 Python Developer  
-🤖 Building AI Assistants  
-🔧 Arduino Enthusiast  
+### Aspiring Data Engineer | Python Developer
 
-## 🚀 Projects
+🎓 B.Tech CSE Student at Dr. D. Y. Patil Dnyaan Prasad Global University.
+
+Passionate about programming, data technologies, and building practical projects. Currently exploring the world of Data Engineering and modern data systems.
+
+### 🛠️ Skills & Technologies
+- **Languages:** Python, SQL
+- **Data Engineering:** Apache Kafka, Apache Spark, Snowflake
+- **Tools:** Git, GitHub, VS Code
+- **Concepts:** OOP, DSA, ETL, Batch & Stream Processing
+
+### 🚀 Projects
 - AKMS AI Assistant
-- Hangman Game
-- Python Learning Journey
+- Python Programming Projects
+- Data Engineering Learning Projects
 
-## 📚 Currently Learning
-- Data Structures & Algorithms
-- Arduino Projects
-- AI Development
+### 📚 Currently Learning
+- Advanced SQL & Python
+- Apache Kafka & Spark
+- Snowflake & Data Pipelines
+- Open Source Contribution
 
-## 🛠️ Skills
-- Python
-- Git & GitHub
-- Arduino
-- OOP
-- File Handling
-- Exception Handling
+### 🎯 2026 Goals
+- Build real-world Data Engineering projects.
+- Strengthen SQL, Python & DSA.
+- Contribute to open source.
+- Grow as a Data Engineer.
 
-## 🎯 Goals for 2026
-- Strengthen DSA skills
-- Build Arduino-based IoT projects
-- Contribute to Open Source
-- Develop AI-powered applications
+### 🤝 Connect With Me
+- **GitHub:** [amol-ukawat](https://github.com/amol-ukawat)
+- **LinkedIn:** [Amol Ukawat](https://www.linkedin.com/in/amol-ukawat-a194913a0/)
+- **Email:** ukawatamol2511@gmail.com
 
-## 📫 Connect With Me
-GitHub: https://github.com/amol-ukawat
+---
+*Learning. Building. Contributing. Growing.* 🚀
