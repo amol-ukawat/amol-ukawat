@@ -89,4 +89,24 @@ Passionate about programming, data technologies, and building practical projects
 - Developing logical thinking and problem-solving skills.
 - Exploring practical programming applications.
 
+## 🏆 Achievements & Certifications
+
+### 📜 Copyright Registration
+**Operators in C**
+- Copyright registered by the Copyright Office, Government of India.
+- Co-author: Ms. Chetana Baviskar.
+- Registration Date: 19 October 2026.
+
+### 🎓 Certifications
+- Python Programming — Reliance Foundation (Skill India Initiative).
+- Web Development — IBM SkillsBuild.
+- Lifelong Professional Skills — IBM SkillsBuild.
+
+### 💼 Internship Experience
+**InAmigos Foundation**
+- Gained experience in research and data collection.
+- Worked on organizing information and preparing research-based reports.
+- Explored the use of data for social-impact initiatives.
+
+
 
