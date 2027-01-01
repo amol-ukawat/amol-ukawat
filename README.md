@@ -23,7 +23,7 @@ Passionate about programming, data technologies, and building practical projects
 - Snowflake & Data Pipelines
 - Open Source Contribution
 
-### 🎯 2026 Goals
+### 🎯 2027 Goals
 - Build real-world Data Engineering projects.
 - Strengthen SQL, Python & DSA.
 - Contribute to open source.
