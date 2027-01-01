@@ -1,4 +1,4 @@
-# Hey, I'm Amol Ukawat 👋
+# Hey, I'm Amol Ukawat 
 
 ### Aspiring Data Engineer | Python Developer
 
