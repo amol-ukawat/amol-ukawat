@@ -113,7 +113,7 @@ Passionate about programming, data technologies, and building practical projects
 ## 🔥 Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=amol-ukawat&theme=tokyonight&hide_border=true" width="70%" />
+  <img src="https://streak-stats.demolab.com/?user=amol-ukawat&theme=tokyonight&hide_border=true&date_format=j%20M%5B%2C%20Y%5D" width="70%" />
 </p>
 
 ## 🌱 My Contribution Journey
